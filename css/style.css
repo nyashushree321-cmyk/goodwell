@@ -418,3 +418,30 @@ footer.ft{display:block;padding:0;background:var(--ink2);color:rgba(255,255,255,
 }
 .logo-img{height:48px}
 @media(max-width:560px){.logo-img{height:38px}}
+
+/* ===== Header: full company name, readable size (all pages) ===== */
+.brand,.ft-logo{gap:.75rem}
+.brand-name{font:800 1.55rem/1.1 'Bricolage Grotesque','Public Sans',sans-serif;letter-spacing:-.01em;color:var(--ink);white-space:nowrap}
+.brand-name b{font-weight:800;color:#1a7f8a}
+.ft-logo .brand-name{color:#fff;font-size:1.45rem}.ft-logo .brand-name b{color:var(--gold)}
+@media(max-width:1280px){.brand-name{font-size:1.35rem}nav{gap:1.05rem}nav a{font-size:.9rem}}
+@media(max-width:560px){.brand-name{font-size:1.05rem}.brand{gap:.5rem}}
+
+/* ===== Brand: sprout icon + one-line name ===== */
+.brand,.ft-logo{display:inline-flex;align-items:center;gap:.8rem;white-space:nowrap;text-decoration:none}
+.brand .logo-img{height:52px;width:auto;margin:0;filter:none;flex:none}
+.brand .brand-name{font:800 1.6rem/1 'Bricolage Grotesque','Public Sans',sans-serif;letter-spacing:-.01em;color:var(--ink);white-space:nowrap}
+.brand .brand-name i{font-style:normal;font-weight:700;color:var(--gold)}
+.brand .brand-name{background:none}.brand .brand-name b{color:#1a7f8a}
+.ft-logo .logo-img{height:52px;width:auto;background:#fff;border-radius:12px;padding:6px 8px;box-shadow:0 6px 16px -6px rgba(0,0,0,.5);flex:none}
+.ft-logo .brand-name{font:800 1.6rem/1 'Bricolage Grotesque',sans-serif;color:#fff;white-space:nowrap}
+.ft-logo .brand-name i{font-style:normal;color:var(--gold)}
+@media(min-width:1101px){.nav nav{gap:1.15rem}.nav nav a{white-space:nowrap;font-size:.92rem}.nav nav .btn{padding:.7rem 1.1rem}}
+@media(max-width:1380px) and (min-width:1101px){.brand .brand-name{font-size:1.35rem}.brand .logo-img{height:46px}.nav nav{gap:.9rem}}
+@media(max-width:1180px){.brand .brand-name{font-size:1.5rem}}
+@media(max-width:560px){.brand{gap:.55rem}.brand .logo-img{height:42px}.brand .brand-name{font-size:1.2rem}.ft-logo .brand-name{font-size:1.3rem}.ft-logo .logo-img{height:44px}}
+@media(max-width:360px){.brand .brand-name{font-size:1.02rem}.brand .logo-img{height:36px}}
+@media(max-width:1300px) and (min-width:1101px){.brand{gap:.55rem}.brand .brand-name{font-size:1.15rem}.brand .logo-img{height:40px}.nav{padding-left:3vw;padding-right:3vw}.nav nav{gap:.7rem}.nav nav a{font-size:.85rem}.nav nav .btn{padding:.6rem .85rem}}
+.ft-logo .brand-name b{color:var(--gold)}
+.ft-logo .brand-name i{color:#fff}
+.brand .brand-name b,.ft-logo .brand-name b{font:inherit;font-weight:800}

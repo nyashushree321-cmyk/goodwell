@@ -1,8 +1,7 @@
-HERO PHOTOS (3 slides)
-Save real photos here as hero-1.jpg, hero-2.jpg, hero-3.jpg (wide, about 1920x900, under 400 KB each).
+HERO PHOTOS (3 slides) - photos only, no text. Text, nav and buttons are live HTML.
+hero-1.jpg  shield / compliance       (slide 1)
+hero-2.jpg  calculator, coins, family (slide 2)
+hero-3.jpg  hourglass                 (slide 3)
+To swap a photo, replace the file (about 1920x800, keep calm space on the left where the white card sits).
 
-hero-1.jpg  Industries / "startups to enterprises" - city skyline or office towers   https://unsplash.com/s/photos/office-buildings
-hero-2.jpg  Accounting and compliance - already contains a laptop/calculator photo (low resolution; replace for sharper result)   https://unsplash.com/s/photos/accountant
-hero-3.jpg  Dedicated team - business meeting or consultation   https://unsplash.com/s/photos/business-meeting
-
-Pick photos with calm space on the left side: the text card sits there. A slide with no photo shows a teal gradient.
+SERVICE PHOTOS: each service card tries images/photo-<service>.jpg first (accounting, compliance, payroll, allied, reporting), then an online photo, then the svc-*.jpg illustration. To use your own photos, save them with those photo-*.jpg names (about 1000x670).
